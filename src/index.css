@@ -1,0 +1,112 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,body{
+  height: 100%;
+  width: 100%;
+  background-color: lightgrey;
+  /* background-color: rgb(152, 147, 147); */
+}
+
+.parent{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 50px 100px;
+}
+
+.card{
+  /* margin-top: 40px;
+  margin-left: 90px; */
+  height: fit-content;
+  width: 300px;
+  /* width: fit-content; */
+  background-color: white;
+  padding: 20px;
+  color: black;
+  border-radius: 20px;
+}
+
+.header{
+  display: flex;
+  justify-content: space-between
+}
+
+#company-logo{
+  font-size: 30px;
+  border: 1px solid white;
+  border-radius: 50%;
+  padding: 5px;
+}
+
+.save{
+  border: 1px solid lightgrey;
+  height:fit-content;
+  padding: 2px 6px;
+  border-radius: 5px;
+  color: lightgrey;
+}
+
+#save-span{
+  font-size: 12px;
+}
+
+#saved-logo{
+  font-size: 12px;
+}
+
+.job-description{
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+#days-span{
+  font-size: 10px;
+  color: lightgrey;
+  margin-left: 5px;
+}
+
+.contract-position-div{
+  display: flex;
+}
+
+#position-level{
+  margin-left: 10px;
+}
+
+.contract-text{
+  font-size: 12px;
+  border: 1px solid black;
+  padding: 2px;
+  background-color: rgb(226, 222, 222);
+  border-radius: 5px;
+}
+
+.footer{
+  margin-top: 80px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.salary{
+  display: flex;
+  flex-direction: column;
+}
+
+#mumbai-span{
+  font-size: 10px;
+  color: lightgrey;
+}
+
+#apply-button{
+  background-color: black;
+  color: white;
+  width: 90px;
+  border-radius: 10px;
+  border: none;
+}
