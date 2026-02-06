@@ -109,4 +109,10 @@ html,body{
   width: 90px;
   border-radius: 10px;
   border: none;
+  cursor: pointer;
+}
+
+#apply-button:hover{
+  background-color: lightgrey;
+  color: black;
 }
